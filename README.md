@@ -59,7 +59,7 @@ Currently, I am expanding my skills in Azure ☁️, large language models (LLMs
 - [Machine Learning Projects](https://github.com/AbdooMohamedd/Machine-Learning-Projects)
 - [Personal Website](https://github.com/AbdooMohamedd/AbdooMohamedd.github.io)
 - [BeautifulSoup Web Scraping Projects](https://github.com/AbdooMohamedd/BeautifulSoup-Web-Scraping-Projects)
-- [Python Data Analysis Projects](https://github.com/AbdooMohamedd/Python-Data-Analysis-Projects)
+- [Python Data Analysis Projects](https://github.com/AbdooMohamedd/Python-Data-Analysis-Projects) 
 
 
 
