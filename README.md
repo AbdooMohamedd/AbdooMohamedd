@@ -18,28 +18,9 @@
 
 <p>
 <picture>
-  <source media="(max-width: 767px)" srcset="assets/start-phone.svg">
-  <source media="(max-width: 1279px)" srcset="assets/start-tablet.svg">
-  <img src="assets/start-desktop.svg" width="100%" alt="In 1: me.introduce(). I&#x27;m an AI engineer from Cairo with a data science background. I spend my time learning how AI works and building production systems with it: agents, retrieval, voice, and the evaluation that shows whether they are good enough. Data science taught me to measure before I trust a result. I bring that habit to LLMs, where a demo is easy and a system people can rely on is hard. I&#x27;m working to be one of the best AI engineers in the region, both in understanding AI and in building with it. In 2: me.focus.head(7).">
-</picture>
-</p>
-
-<table>
-<tr><th></th><th align="left">focus</th><th align="left">question</th></tr>
-<tr><td>0</td><td nowrap><b>Cost</b></td><td nowrap>Does this step need a large model, or any model at all?</td></tr>
-<tr><td>1</td><td nowrap><b>Latency</b></td><td nowrap>What is the user waiting for, and can it be cached, streamed or run in parallel?</td></tr>
-<tr><td>2</td><td nowrap><b>Security</b></td><td nowrap>What happens when the input, or a document the agent reads, is an attack?</td></tr>
-<tr><td>3</td><td nowrap><b>Reliability</b></td><td nowrap>When a model or a tool fails, does the user still get something useful?</td></tr>
-<tr><td>4</td><td nowrap><b>Evaluation</b></td><td nowrap>How do I know this version is better than the last one?</td></tr>
-<tr><td>5</td><td nowrap><b>Observability</b></td><td nowrap>When an answer is wrong, can I trace it to the step that caused it?</td></tr>
-<tr><td>6</td><td nowrap><b>Compliance</b></td><td nowrap>Which data should the model never see, and does the code enforce that?</td></tr>
-</table>
-
-<p>
-<picture>
-  <source media="(max-width: 767px)" srcset="assets/work-phone.svg">
-  <source media="(max-width: 1279px)" srcset="assets/work-tablet.svg">
-  <img src="assets/work-desktop.svg" width="100%" alt="In 3: me.graph.draw(). I work across the full AI engineering stack, with a focus on the LangChain ecosystem: LangChain, LangGraph, LangSmith and the tools around them. Tools change quickly, though, so my main focus is on what lasts: Understanding AI: how models work, where they fail, and why. Using AI: in my own work, so I know where it helps and where it gets in the way. Building with AI: turning that understanding into software people can depend on. In 4: me.why(&quot;ArabicAI&quot;). Most good material on AI is in English, and much of what exists in Arabic is thin or translated word by word. I don&#x27;t think language should decide who gets to understand this technology, so I&#x27;m building arabicai.dev: a free AI course in Arabic, from &quot;what is AI?&quot; to building your own agents, with a full English version of every lesson. Come and build it with me. Fix a typo, review a lesson, draw a visual or write a lesson of your own. You don&#x27;t have to write code to help. The buttons below take you to the repo and the contributors guide.">
+  <source media="(max-width: 767px)" srcset="assets/main-phone.svg">
+  <source media="(max-width: 1279px)" srcset="assets/main-tablet.svg">
+  <img src="assets/main-desktop.svg" width="100%" alt="In 1: me.introduce(). I&#x27;m an AI engineer from Cairo with a data science background. I spend my time learning how AI works and building production systems with it: agents, retrieval, voice, and the evaluation that shows whether they are good enough. Data science taught me to measure before I trust a result. I bring that habit to LLMs, where a demo is easy and a system people can rely on is hard. I&#x27;m working to be one of the best AI engineers in the region, both in understanding AI and in building with it. In 2: me.focus.head(7). Cost: Does this step need a large model, or any model at all? Latency: What is the user waiting for, and can it be cached, streamed or run in parallel? Security: What happens when the input, or a document the agent reads, is an attack? Reliability: When a model or a tool fails, does the user still get something useful? Evaluation: How do I know this version is better than the last one? Observability: When an answer is wrong, can I trace it to the step that caused it? Compliance: Which data should the model never see, and does the code enforce that? In 3: me.graph.draw(). I work across the full AI engineering stack, with a focus on the LangChain ecosystem: LangChain, LangGraph, LangSmith and the tools around them. Tools change quickly, though, so my main focus is on what lasts: Understanding AI: how models work, where they fail, and why. Using AI: in my own work, so I know where it helps and where it gets in the way. Building with AI: turning that understanding into software people can depend on. In 4: me.why(&quot;ArabicAI&quot;). Most good material on AI is in English, and much of what exists in Arabic is thin or translated word by word. I don&#x27;t think language should decide who gets to understand this technology, so I&#x27;m building arabicai.dev: a free AI course in Arabic, from &quot;what is AI?&quot; to building your own agents, with a full English version of every lesson. Come and build it with me. Fix a typo, review a lesson, draw a visual or write a lesson of your own. You don&#x27;t have to write code to help. The buttons below take you to the repo and the contributors guide.">
 </picture>
 </p>
 
